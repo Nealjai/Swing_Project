@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:02:40.246153+00:00",
+  "generated_at": "2026-12-15T10:28:27.885609+00:00",
   "regime_label": "Bear",
   "signals": {
     "spy_close_above_sma200": false,
@@ -7,7 +7,7 @@
     "sma50_up_10d": false
   },
   "spy_close": 697.4299926757812,
-  "vix_close": 24.610000610351562,
+  "vix_close": 23.90999984741211,
   "distribution_day_count_25d": 8,
   "distribution_day_count_25d_series": [
     0,
