@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:02:03.301048+00:00",
+  "generated_at": "2026-12-29T09:36:10.017217+00:00",
   "regime_label": "Choppy",
   "signals": {
     "spy_close_above_sma200": true,
@@ -7,7 +7,7 @@
     "sma50_up_10d": false
   },
   "spy_close": 738.5800170898438,
-  "vix_close": 15.430000305175781,
+  "vix_close": 15.800000190734863,
   "distribution_day_count_25d": 6,
   "distribution_day_count_25d_series": [
     0,
@@ -9789,7 +9789,7 @@
       42676600.0,
       34150600.0,
       27997500.0,
-      37379774.0
+      38147500.0
     ],
     "sma50": [
       440.2152020263672,
